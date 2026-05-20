@@ -1,0 +1,6 @@
+{
+  "name": "PetCorp",
+  "description": "Premium Full-Stack Ecommerce & AI Aquarium/Pet Care Companion from Bangalore",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
